@@ -1,5 +1,5 @@
-:HL["/_next/static/css/2261bd58de08f921.css","style"]
+:HL["/_next/static/css/42319e6c0cadd4c7.css","style"]
 :HL["/_next/static/css/61a760a06fafe7a1.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"politika","h":96,"c":"$Q2"}]]
-0:{"b":"nvFjmu9QTrlhlirhhU_Ct","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"1AENUP3ach8E0cMCiH9FP","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
