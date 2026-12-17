@@ -1,7 +1,7 @@
-:HL["/_next/static/css/650c9e830e1da1cd.css","style"]
+:HL["/_next/static/css/37397bb705d6b6a7.css","style"]
 :HL["/_next/static/css/de2b4490c680476d.css","style"]
 :HL["/_next/static/css/62219bab79d026d6.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"steklyannye-peregorodki","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"produkciya","h":96,"c":"$Q2"}]]
-0:{"b":"ORTFiyfwkSdCsRcjWZbHf","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"vPSos-K99sBXlM6ArvViq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
