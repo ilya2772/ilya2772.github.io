@@ -1,6 +1,6 @@
-:HL["/_next/static/css/e6298af5a28fc843.css","style"]
+:HL["/_next/static/css/b48cd3adc383ffd7.css","style"]
 :HL["/_next/static/css/0c1e15b70e3e2e34.css","style"]
 :HL["/_next/static/css/56aa12e75d1df3ec.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"o-kompanii","h":96,"c":"$Q2"}]]
-0:{"b":"5J_Qs3IYD0BTaBOyklkWI","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"PMxCqcdoPS99tHLF-j7ae","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
