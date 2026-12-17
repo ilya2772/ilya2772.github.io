@@ -1,8 +1,8 @@
-:HL["/_next/static/css/5dcc0e93bb2a2341.css","style"]
+:HL["/_next/static/css/0b1a0d8b46493018.css","style"]
 :HL["/_next/static/css/0c1e15b70e3e2e34.css","style"]
 :HL["/_next/static/css/3b80b8eb5554dd91.css","style"]
 :HL["/_next/static/css/e1d479200f5187f8.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"vorota","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"produkciya","h":96,"c":"$Q2"}]]
-0:{"b":"T4FAx4jtny2fPS4IL2XMI","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"JIHJxA7xoRMzXhoUXdF7c","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

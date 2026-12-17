@@ -8,18 +8,18 @@ d:I[554,[],"$c"]
 f:"MetadataBoundary"
 10:I[554,[],"$f"]
 12:I[1705,[],"default",1]
-:HL["/_next/static/css/5dcc0e93bb2a2341.css","style"]
+:HL["/_next/static/css/0b1a0d8b46493018.css","style"]
 :HL["/_next/static/css/0c1e15b70e3e2e34.css","style"]
 :HL["/_next/static/css/6b2ea69c13a0578e.css","style"]
 6:X
 7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L8",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0c1e15b70e3e2e34.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/6b2ea69c13a0578e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":false,"v":null}}]]
 3:[["children",{"s":"portfolio","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
-0:{"P":null,"c":["","portfolio",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5dcc0e93bb2a2341.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$Ld",null,{"children":"$Le"}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":"$L11"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$12",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"T4FAx4jtny2fPS4IL2XMI"}
+0:{"P":null,"c":["","portfolio",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0b1a0d8b46493018.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$Ld",null,{"children":"$Le"}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":"$L11"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$12",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"JIHJxA7xoRMzXhoUXdF7c"}
 13:"static/chunks/166-233b949a73784eda.js"
-14:"static/chunks/app/portfolio/page-88b509c723a98d54.js"
+14:"static/chunks/app/portfolio/page-2a02b7be0c390639.js"
 15:I[2362,["166","$13","281","$14"],""]
 16:I[3086,["166","$13","281","$14"],"default"]
-17:"static/chunks/app/layout-f39ddd4ab45c077d.js"
+17:"static/chunks/app/layout-095d20f1028045c8.js"
 18:I[5875,["177","$17"],"default"]
 6:C
 8:["$","main",null,{"children":["$","section",null,{"className":"inside wrap","children":[["$","nav",null,{"aria-label":"Хлебные крошки","className":"inside-nav","children":[["$","$L15",null,{"href":"/","children":"Главная"}],"$undefined",["$","span",null,{"aria-current":"page","children":"Портфолио"}]]}],["$undefined",["$","h1",null,{"children":"Портфолио"}],"$undefined"],[["$","$L16",null,{}],false]]}]}]
