@@ -8,16 +8,16 @@ d:I[554,[],"$c"]
 f:"MetadataBoundary"
 10:I[554,[],"$f"]
 12:I[1705,[],"default",1]
-:HL["/_next/static/css/37397bb705d6b6a7.css","style"]
-:HL["/_next/static/css/de2b4490c680476d.css","style"]
+:HL["/_next/static/css/3589d7102dd5e0ac.css","style"]
+:HL["/_next/static/css/0c1e15b70e3e2e34.css","style"]
 6:X
-7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L8",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/de2b4490c680476d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":false,"v":null}}]]
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L8",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0c1e15b70e3e2e34.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":false,"v":null}}]]
 3:[["children",{"s":"politika","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
-0:{"P":null,"c":["","politika",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/37397bb705d6b6a7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$Ld",null,{"children":"$Le"}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":"$L11"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$12",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"vPSos-K99sBXlM6ArvViq"}
+0:{"P":null,"c":["","politika",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/3589d7102dd5e0ac.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$Ld",null,{"children":"$Le"}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":"$L11"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$12",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"hz6r2JUTveUKutwa343LZ"}
 13:"static/chunks/166-233b949a73784eda.js"
-14:"static/chunks/app/politika/page-30ee3b312db1e485.js"
+14:"static/chunks/app/politika/page-5049d9ad1977ac73.js"
 15:I[2362,["166","$13","310","$14"],""]
-16:"static/chunks/app/layout-cae17472bdb421e3.js"
+16:"static/chunks/app/layout-eaa27d4624ead9d5.js"
 17:I[5875,["177","$16"],"default"]
 6:C
 8:["$","main",null,{"className":"policy","children":["$","section",null,{"className":"inside wrap","children":[["$","nav",null,{"aria-label":"Хлебные крошки","className":"inside-nav","children":[["$","$L15",null,{"href":"/","children":"Главная"}],"$undefined",["$","span",null,{"aria-current":"page","children":"Обработка персональных данных"}]]}],["$undefined",["$","h1",null,{"children":"Обработка персональных данных"}],"$undefined"],[["$","p",null,{"className":"inside-text","children":"В демонстрационной версии отправка заявок и загрузка файлов отключены."}],["$","$L15",null,{"className":"inside-link","href":"/kontakty","children":"Контакты ↗"}]]]}]}]
