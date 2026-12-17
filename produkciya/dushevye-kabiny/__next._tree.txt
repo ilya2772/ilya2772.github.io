@@ -1,7 +1,7 @@
-:HL["/_next/static/css/3421fc92f5ffe923.css","style"]
+:HL["/_next/static/css/1ee812e3faa27e61.css","style"]
 :HL["/_next/static/css/3d03bd233a24520a.css","style"]
-:HL["/_next/static/css/ad47fa0f67b5f5e8.css","style"]
+:HL["/_next/static/css/62219bab79d026d6.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"dushevye-kabiny","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"produkciya","h":96,"c":"$Q2"}]]
-0:{"b":"QELgBiJswmwlOw_qTRXl4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"AMosx6UoUcWAuqC_8wIlr","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
