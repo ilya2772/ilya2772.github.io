@@ -1,8 +1,8 @@
 :HL["/_next/static/css/4368b0bc568a32cd.css","style"]
 :HL["/_next/static/css/0c1e15b70e3e2e34.css","style"]
-:HL["/_next/static/css/941d89afca2b90be.css","style"]
+:HL["/_next/static/css/53ba51eb156c4479.css","style"]
 :HL["/_next/static/css/e1d479200f5187f8.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"okna","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"produkciya","h":96,"c":"$Q2"}]]
-0:{"b":"GKi3fpcgShCWwsOghjgZ5","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"TQ2bdvB2YDVbrePHDN2Kt","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
