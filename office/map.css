@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+}
+#map {
+  height: 100dvh;
+  background: #e8efe7;
+  font-family: Arial, sans-serif;
+}
+.office svg {
+  filter: drop-shadow(0 3px 4px #17293240);
+}
+.office span,
+#center {
+  position: absolute;
+  background: white;
+  color: #182333;
+  box-shadow: 0 3px 14px #17293230;
+  border-radius: 6px;
+}
+.office span {
+  bottom: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  padding: 7px 12px;
+  font:
+    600 14px/1.35 Arial,
+    sans-serif;
+}
+#center {
+  top: 98px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: none;
+  cursor: pointer;
+  z-index: 1000;
+}
+#center:hover {
+  background: #f1f1f1;
+}
+#map .leaflet-control-zoom a {
+  width: 36px;
+  height: 36px;
+  line-height: 36px;
+}
+#map .leaflet-control-zoom {
+  border-color: transparent;
+  box-shadow: 0 2px 8px #0002;
+}
+#map .leaflet-control-attribution {
+  font-size: 11px;
+}

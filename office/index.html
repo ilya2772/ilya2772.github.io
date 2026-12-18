@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>МирАльКон на карте Могилёва</title>
+    <link rel="stylesheet" href="leaflet/leaflet.css" />
+    <link rel="stylesheet" href="map.css" />
+    <script defer src="leaflet/leaflet.js"></script>
+    <script defer src="map.js"></script>
+  </head>
+  <body>
+    <div id="map" aria-label="Расположение офиса МирАльКон"></div>
+    <button
+      id="center"
+      type="button"
+      aria-label="Вернуться к офису"
+      title="Вернуться к офису"
+    >
+      <svg
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+      >
+        <circle cx="12" cy="12" r="8" />
+        <circle cx="12" cy="12" r="3" />
+        <path d="M12 0v4m0 16v4M0 12h4m16 0h4" />
+      </svg>
+    </button>
+  </body>
+</html>
