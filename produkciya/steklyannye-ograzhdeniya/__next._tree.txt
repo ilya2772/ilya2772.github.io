@@ -1,8 +1,8 @@
-:HL["/_next/static/css/4368b0bc568a32cd.css","style"]
+:HL["/_next/static/css/a8de9185f2752818.css","style"]
 :HL["/_next/static/css/0c1e15b70e3e2e34.css","style"]
 :HL["/_next/static/css/ec90e366dda46f3c.css","style"]
 :HL["/_next/static/css/e1d479200f5187f8.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"steklyannye-ograzhdeniya","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"produkciya","h":96,"c":"$Q2"}]]
-0:{"b":"frf7FPPagNbNuy1IjMSbM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"0p4Nv9wOtuEZHpV2AmGQL","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
