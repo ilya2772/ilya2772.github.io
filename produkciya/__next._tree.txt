@@ -4,4 +4,4 @@
 :HL["/dveri.webp","image",{"imageSrcSet":"/catalog/dveri-400.webp 400w, /catalog/dveri-800.webp 800w, /dveri.webp 1536w","imageSizes":"(max-width: 740px) 90vw, (max-width: 1600px) 45vw, 720px","fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"produkciya","h":96,"c":"$Q2"}]]
-0:{"b":"vn0vk7VXP5IciHcNT_kgW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"E7D81V32zLdyrf7yflfOF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

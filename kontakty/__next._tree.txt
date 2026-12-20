@@ -4,4 +4,4 @@
 :HL["/_next/static/css/d25df38b61eb079f.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"kontakty","h":96,"c":"$Q2"}]]
-0:{"b":"vn0vk7VXP5IciHcNT_kgW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"E7D81V32zLdyrf7yflfOF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

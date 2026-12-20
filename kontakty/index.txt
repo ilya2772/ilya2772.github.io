@@ -15,15 +15,15 @@ f:"MetadataBoundary"
 6:X
 7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L8",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0c1e15b70e3e2e34.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/67cc41858eaecc92.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/css/d25df38b61eb079f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":false,"v":null}}]]
 3:[["children",{"s":"kontakty","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
-0:{"P":null,"c":["","kontakty",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/985f8a349a44662a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$Ld",null,{"children":"$Le"}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":"$L11"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$12",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"vn0vk7VXP5IciHcNT_kgW"}
+0:{"P":null,"c":["","kontakty",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/985f8a349a44662a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$Ld",null,{"children":"$Le"}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":"$L11"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$12",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E7D81V32zLdyrf7yflfOF"}
 13:"static/chunks/166-233b949a73784eda.js"
 14:"static/chunks/478-857a178b02d74afc.js"
-15:"static/chunks/app/kontakty/page-1216c0e907cb6322.js"
+15:"static/chunks/app/kontakty/page-4c9c3a16ec41d900.js"
 16:I[2362,["166","$13","478","$14","356","$15"],""]
 18:I[5655,["166","$13","478","$14","356","$15"],"Image"]
 19:I[3497,["166","$13","478","$14","356","$15"],"default"]
 1a:I[7478,["166","$13","478","$14","356","$15"],"default"]
-1b:"static/chunks/app/layout-1de88afdecd85a08.js"
+1b:"static/chunks/app/layout-7d5faebb24ce29ef.js"
 1c:I[5875,["177","$1b"],"default"]
 6:C
 17:[["$","source",null,{"srcSet":"/catalog/detail-400.webp 400w, /catalog/detail-800.webp 800w, /detail.webp 1536w","sizes":"(max-width: 760px) 90vw, 45vw"}],["$","$L18",null,{"width":1200,"height":850,"src":"/detail.webp","alt":"Ручки алюминиевых дверей","loading":"eager","fetchPriority":"high","sizes":"(max-width: 760px) 90vw, 45vw"}]]
